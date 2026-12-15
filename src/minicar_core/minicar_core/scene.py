@@ -60,12 +60,12 @@ def camera_mount(x: float, y: float, z: float, pitch_down: float, yaw: float = 0
 
 
 def default_tag(tag_id: int = 0) -> TagSpec:
-    """Default sim layout: tag on a wall at x=0 facing +x, centre 0.25 m high."""
-    return TagSpec(tag_id=tag_id, x=0.0, y=0.0, normal_yaw=0.0, height=0.25, size=0.12)
+    """Default sim layout: tag on a wall at x=0 facing +x, centre 0.22 m high."""
+    return TagSpec(tag_id=tag_id, x=0.0, y=0.0, normal_yaw=0.0, height=0.22, size=0.12)
 
 
 def default_camera_mount() -> np.ndarray:
-    return camera_mount(0.12, 0.0, 0.20, math.radians(8.0))
+    return camera_mount(0.12, 0.0, 0.20, math.radians(2.0))
 
 
 __all__ = [
