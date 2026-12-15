@@ -1,0 +1,39 @@
+{
+  "n": 100,
+  "declared_success_rate": 1.0,
+  "within_tolerance_rate": 0.97,
+  "tolerance_mm": 20.0,
+  "tolerance_deg": 2.0,
+  "pos_err_mm": {
+    "mean": 4.2417864204192295,
+    "median": 2.0695629703591294,
+    "p95": 15.556711039218614,
+    "max": 18.031213106646042
+  },
+  "yaw_err_deg": {
+    "mean": 0.7331131029716764,
+    "median": 0.6374400022262259,
+    "p95": 1.53486505318297,
+    "max": 2.182306104518498
+  },
+  "duration_s": {
+    "mean": 7.1235,
+    "median": 7.25,
+    "p95": 8.1075,
+    "max": 8.55
+  },
+  "source": "simulation",
+  "mode": "policy",
+  "seed": 0,
+  "extrinsics_error": null,
+  "goal": [
+    0.5,
+    0.0,
+    3.141592653589793
+  ],
+  "command": "python3 scripts/run_sim_trials.py --mode policy --n 100 --seed 0",
+  "safety_max_speed": 0.3494513928890228,
+  "v_max": 0.4,
+  "est_minus_true_pos_mm_median": 1.0728051676204484,
+  "wall_time_s": 46.4223735332489
+}

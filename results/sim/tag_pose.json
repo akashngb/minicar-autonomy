@@ -1,0 +1,76 @@
+{
+  "source": "simulation",
+  "command": "python3 scripts/eval_tag_pose.py",
+  "per_bin": [
+    {
+      "range_m": [
+        0.3,
+        0.6
+      ],
+      "views": 60,
+      "detected": 59,
+      "trans_mm_median": 1.446960703263024,
+      "trans_mm_p95": 2.026153136778763,
+      "rot_deg_median": 0.35192275831074415,
+      "rot_deg_p95": 1.0487847836641537,
+      "planar_xy_mm_median": 1.5240093434402273,
+      "planar_yaw_deg_median": 0.19993420697760483
+    },
+    {
+      "range_m": [
+        0.6,
+        1.0
+      ],
+      "views": 60,
+      "detected": 60,
+      "trans_mm_median": 3.2303111234884825,
+      "trans_mm_p95": 6.548201132695745,
+      "rot_deg_median": 0.7693877410127876,
+      "rot_deg_p95": 3.133873316403479,
+      "planar_xy_mm_median": 3.485959507746313,
+      "planar_yaw_deg_median": 0.6013399715690921
+    },
+    {
+      "range_m": [
+        1.0,
+        1.5
+      ],
+      "views": 60,
+      "detected": 60,
+      "trans_mm_median": 10.531348460141537,
+      "trans_mm_p95": 18.103751343893737,
+      "rot_deg_median": 1.9746940137156268,
+      "rot_deg_p95": 10.365533600433716,
+      "planar_xy_mm_median": 11.116726062740355,
+      "planar_yaw_deg_median": 1.2623850666698853
+    },
+    {
+      "range_m": [
+        1.5,
+        2.0
+      ],
+      "views": 60,
+      "detected": 60,
+      "trans_mm_median": 26.981508044889203,
+      "trans_mm_p95": 49.303175420962035,
+      "rot_deg_median": 7.904848844937521,
+      "rot_deg_p95": 16.592754107025293,
+      "planar_xy_mm_median": 33.27982723010725,
+      "planar_yaw_deg_median": 5.595923716107364
+    },
+    {
+      "range_m": [
+        2.0,
+        2.5
+      ],
+      "views": 60,
+      "detected": 60,
+      "trans_mm_median": 46.82853718204221,
+      "trans_mm_p95": 72.25030911485277,
+      "rot_deg_median": 10.302647867915534,
+      "rot_deg_p95": 19.87607076247083,
+      "planar_xy_mm_median": 50.47983860522193,
+      "planar_yaw_deg_median": 7.563685792395993
+    }
+  ]
+}
