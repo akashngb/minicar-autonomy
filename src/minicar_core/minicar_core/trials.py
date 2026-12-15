@@ -115,7 +115,10 @@ def run_episode(
     trial: int = 0,
     detector: TagDetector | None = None,
     log: list | None = None,
+    T_base_cam_stack: np.ndarray | None = None,
 ) -> EpisodeResult:
+    """Run one trial. ``T_base_cam_stack`` lets the stack use a (mis)calibrated
+    extrinsic while the simulator renders with the true one."""
     cfg = cfg or EpisodeConfig()
     wall0 = time.time()
     tag = next(t for t in sim.tags if t.tag_id == cfg.tag_id)
@@ -125,7 +128,8 @@ def run_episode(
     nominal = sim.p.nominal
     odom = WheelOdometry(nominal)
     hist = OdomHistory()
-    loc = TagGoalLocalizer(sim.T_base_cam, tag.height, cfg.localizer)
+    T_bc = sim.T_base_cam if T_base_cam_stack is None else T_base_cam_stack
+    loc = TagGoalLocalizer(T_bc, tag.height, cfg.localizer)
     safety = SafetyFilter(cfg.safety)
     proposer.reset()
     detector = detector or TagDetector()
