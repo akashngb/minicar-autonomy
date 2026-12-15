@@ -1,0 +1,35 @@
+{
+  "source": "simulation (unit fuzz of minicar_core.safety)",
+  "command": "python3 scripts/eval_safety.py",
+  "streams": 2000,
+  "ticks": 800000,
+  "stream_kinds": [
+    "uniform",
+    "huge",
+    "nan_inf",
+    "bang_bang",
+    "policy_garbage_obs"
+  ],
+  "violations": {
+    "speed": 0,
+    "wheel": 0,
+    "accel": 0,
+    "brake": 0,
+    "estop": 0,
+    "standoff": 0,
+    "non_finite": 0
+  },
+  "limits": {
+    "v_max": 0.4,
+    "w_max": 1.8,
+    "a_max": 0.6,
+    "a_brake": 1.2,
+    "alpha_max": 4.0,
+    "alpha_brake": 8.0,
+    "wheel_v_max": 0.5,
+    "track_width": 0.36,
+    "timeout": 0.25,
+    "standoff": 0.2,
+    "max_dt": 0.1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "n": 20,
+  "declared_success_rate": 1.0,
+  "tolerance_mm": 20.0,
+  "tolerance_deg": 2.0,
+  "true_pos_err_mm": {
+    "n": 20,
+    "mean": 5.808085092897562,
+    "median": 4.796070231025998,
+    "p95": 11.639383253083873,
+    "max": 14.596850930720555
+  },
+  "true_yaw_err_deg": {
+    "n": 20,
+    "mean": 0.8305236659366347,
+    "median": 0.7016952525520384,
+    "p95": 1.546193069414431,
+    "max": 1.7688588390621358
+  },
+  "true_within_tolerance_rate": 1.0,
+  "est_pos_err_mm": {
+    "n": 20,
+    "mean": 7.200846934921062,
+    "median": 6.278770165155338,
+    "p95": 13.75938161438132,
+    "max": 18.258765849168096
+  },
+  "est_yaw_err_deg": {
+    "n": 20,
+    "mean": 0.7687461407051552,
+    "median": 0.7176169953446075,
+    "p95": 1.5121278687242365,
+    "max": 1.7381207522917033
+  },
+  "est_within_tolerance_rate": 1.0,
+  "source": "simulation",
+  "backend": "sim",
+  "mode": "controller",
+  "goal": [
+    0.5,
+    0.0,
+    3.141592653589793
+  ],
+  "csv": "results/sim/ros_trials_controller/trials.csv",
+  "command": "scripts/run_ros_sim_trials.sh 20 controller 0"
+}
