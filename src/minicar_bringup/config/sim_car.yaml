@@ -1,0 +1,34 @@
+# Car profile used by the simulator. All values here are *simulation* values.
+# The simulator's drivetrain imperfections (slip, deadband, geometry mismatch)
+# live in minicar_core/sim.py and are deliberately NOT known to the stack.
+name: sim_car
+drivetrain:
+  wheel_radius: 0.0825     # m
+  track_width: 0.36        # m
+  ticks_per_rev: 90
+  max_wheel_speed: 12.0    # rad/s
+camera:
+  width: 640
+  height: 480
+  hfov_deg: 70.0
+  D: [-0.25, 0.08, 0.001, -0.0005, -0.01]
+extrinsics:                # base_link -> camera_optical
+  xyz: [0.12, 0.0, 0.20]
+  camera_link_rpy_deg: [0.0, 2.0, 0.0]   # roll, pitch (down +), yaw of a body-style camera_link
+tags:
+  # x, y, normal_yaw_deg place the tag in the simulated world only.
+  - {id: 0, size: 0.12, height: 0.22, x: 0.0, y: 0.0, normal_yaw_deg: 0.0}
+controller:
+  pos_tol: 0.02            # m
+  yaw_tol_deg: 2.0
+safety:
+  v_max: 0.40
+  w_max: 1.8
+  a_max: 0.6
+  a_brake: 1.2
+  alpha_max: 4.0
+  alpha_brake: 8.0
+  wheel_v_max: 0.5
+  track_width: 0.36
+  timeout: 0.25
+  standoff: 0.20

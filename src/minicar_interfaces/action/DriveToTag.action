@@ -1,0 +1,25 @@
+# Drive to a pose expressed in a tag's ground frame:
+#   origin = tag centre projected onto the floor, x = outward normal of the
+#   printed face (horizontal), z = up. (0.5, 0, pi) = 0.5 m in front of the
+#   tag, facing it.
+int32 tag_id
+float64 x
+float64 y
+float64 yaw
+float64 pos_tolerance   # m; <= 0 uses the node default
+float64 yaw_tolerance   # rad; <= 0 uses the node default
+float64 timeout         # s; <= 0 uses the node default
+string mode             # "controller" | "policy" | "" (node default)
+---
+bool success
+string reason           # reached | timeout | tag_not_found | canceled | aborted
+float64 est_pos_error   # m: the stack's own estimate of the final error
+float64 est_yaw_error   # rad
+float64 est_along_error # m, along the goal heading
+float64 est_lateral_error
+float64 duration        # s
+---
+float64 distance_remaining
+float64 yaw_remaining
+string phase
+bool tag_localized

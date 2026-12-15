@@ -1,0 +1,33 @@
+# Real-car profile. EVERY value marked TODO is a placeholder copied from the
+# simulator and must be measured on the car (see HARDWARE.md).
+name: minicar
+drivetrain:
+  wheel_radius: 0.0825     # TODO measure: effective rolling radius (m)
+  track_width: 0.36        # TODO measure: wheel contact centre to centre (m)
+  ticks_per_rev: 90        # TODO confirm from firmware (hall states per revolution)
+  max_wheel_speed: 12.0    # TODO from firmware limits (rad/s)
+camera:
+  # TODO after scripts/calibrate_camera.py: replace with
+  #   calibration_file: camera.yaml
+  width: 640
+  height: 480
+  hfov_deg: 70.0
+extrinsics:                # base_link -> camera_optical. TODO: scripts/calibrate_extrinsics.py
+  xyz: [0.12, 0.0, 0.20]   # TODO tape-measure as the initial guess
+  camera_link_rpy_deg: [0.0, 0.0, 0.0]
+tags:
+  - {id: 0, size: 0.12, height: 0.22}   # TODO printed black-square edge (m), centre height above floor (m)
+controller:
+  pos_tol: 0.02
+  yaw_tol_deg: 2.0
+safety:                    # start conservative on the real car
+  v_max: 0.25
+  w_max: 1.2
+  a_max: 0.4
+  a_brake: 1.0
+  alpha_max: 3.0
+  alpha_brake: 6.0
+  wheel_v_max: 0.35
+  track_width: 0.36        # keep equal to drivetrain.track_width
+  timeout: 0.25
+  standoff: 0.20
